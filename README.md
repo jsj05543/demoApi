@@ -1,4 +1,4 @@
-# GitHubへアップロードしたいプロジェクトディレクトリへ移動
+# GitHubへアップロードしたいプロジェクトディレクトリへ移動　説明
 ```
 $ cd /path/to/your/project
 $ git init
